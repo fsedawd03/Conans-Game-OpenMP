@@ -61,8 +61,10 @@ int main(int argc, char* argv[])
     uint8_t* grid = (uint8_t*)calloc(grid_size, sizeof(uint8_t));
     uint8_t* nextGrid = (uint8_t*)calloc(grid_size, sizeof(uint8_t));
 
+    //InitializeGrid(grid, total_cols, BEEHIVE_HEIGHT, BEEHIVE_WIDTH, beehive);
+    //InitializeGrid(grid, total_cols, GLIDER_HEIGHT, GLIDER_WIDTH, glider);
     InitializeGrid(grid, total_cols, GROWER_HEIGHT, GROWER_WIDTH, grower);
-
+    
     double start = omp_get_wtime();
 
     for (size_t it = 0; it < ITERATIONS; it++)
