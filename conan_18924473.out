@@ -1,0 +1,34 @@
+Conan parallelism
+
+CPUS:  1
+Population: 3647
+Time taken: 139.281758s
+DONE 
+CPUS:  2
+Population: 3647
+Time taken: 69.519000s
+DONE 
+CPUS:  4
+Population: 3647
+Time taken: 34.874340s
+DONE 
+CPUS:  8
+Population: 3647
+Time taken: 17.535474s
+DONE 
+CPUS:  16
+Population: 3647
+Time taken: 8.833607s
+DONE 
+CPUS:  32
+Population: 3647
+Time taken: 4.500126s
+DONE 
+CPUS:  64
+Population: 3647
+Time taken: 2.382794s
+DONE 
+CPUS:  128
+Population: 3647
+Time taken: 1.418222s
+DONE 
