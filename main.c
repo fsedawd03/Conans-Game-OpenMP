@@ -89,10 +89,12 @@ int main(int argc, char* argv[])
 
     // Population count using the current 'grid' pointer
     size_t pop = 0;
-    #pragma omp parallel for reduction(+:pop)
-    for (size_t i = 0; i < grid_size; i++) {
-        pop += grid[i];
-    }
+    #pragma omp parallel for reduction(+:pop) collapse(2)
+    for (size_t r = BORDER; r < total_rows - BORDER; r++)
+        for (size_t c = BORDER; c < total_cols - BORDER; c++)
+        {
+            pop += grid[r * total_cols + c];
+        }
 
     printf("Population: %zu\n", pop);
     printf("Time taken: %.6fs\n", end - start);
