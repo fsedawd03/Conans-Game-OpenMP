@@ -69,7 +69,7 @@ int main(int argc, char* argv[])
 
     for (size_t it = 0; it < ITERATIONS; it++)
     {
-        #pragma omp parallel for collapse(2) schedule(static)
+        #pragma omp parallel for schedule(static)
         for (size_t r = 1; r < total_rows - 1; r++)
         {
             for (size_t c = 1; c < total_cols - 1; c++)
@@ -89,7 +89,7 @@ int main(int argc, char* argv[])
 
     // Population count using the current 'grid' pointer
     size_t pop = 0;
-    #pragma omp parallel for reduction(+:pop) collapse(2)
+    #pragma omp parallel for reduction(+:pop)
     for (size_t r = BORDER; r < total_rows - BORDER; r++)
         for (size_t c = BORDER; c < total_cols - BORDER; c++)
         {
